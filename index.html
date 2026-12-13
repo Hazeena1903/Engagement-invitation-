@@ -1,0 +1,285 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>A Beautiful Beginning | Engagement Invitation</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:wght@400;500;600&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #f9f5ed;
+  color: #66533b;
+  font-family: 'Poppins', sans-serif;
+  text-align: center;
+}
+
+.hero {
+  min-height: 100vh;
+  padding: 45px 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background:
+    radial-gradient(circle, #fffdf8, #f4eadb);
+}
+
+.invitation {
+  width: 100%;
+  max-width: 650px;
+  padding: 55px 25px;
+  border: 2px solid #c5a46d;
+  outline: 1px solid #c5a46d;
+  outline-offset: 7px;
+  position: relative;
+  animation: appear 1.5s ease;
+}
+
+@keyframes appear {
+  from { opacity: 0; transform: translateY(25px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.bismillah {
+  font-size: 27px;
+  color: #a88b5b;
+  margin-bottom: 25px;
+}
+
+.small-title {
+  letter-spacing: 5px;
+  font-size: 11px;
+  text-transform: uppercase;
+  color: #a68b60;
+  margin-bottom: 20px;
+}
+
+h1 {
+  font-family: 'Great Vibes', cursive;
+  font-size: clamp(45px, 10vw, 75px);
+  color: #a7834e;
+  font-weight: normal;
+  margin: 15px 0;
+}
+
+.names {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(27px, 7vw, 42px);
+  line-height: 1.5;
+  color: #755d40;
+}
+
+.ampersand {
+  font-family: 'Great Vibes', cursive;
+  font-size: 40px;
+  color: #b99a68;
+}
+
+.message {
+  font-size: 13px;
+  line-height: 2;
+  max-width: 440px;
+  margin: 25px auto;
+  color: #796c5a;
+}
+
+.gold-line {
+  width: 90px;
+  height: 1px;
+  background: #c5a46d;
+  margin: 25px auto;
+}
+
+.details {
+  font-family: 'Playfair Display', serif;
+  font-size: 22px;
+  line-height: 1.8;
+  color: #8c7048;
+}
+
+.label {
+  font-family: 'Poppins', sans-serif;
+  font-size: 10px;
+  letter-spacing: 3px;
+  color: #a68b60;
+  text-transform: uppercase;
+  margin-top: 20px;
+}
+
+.countdown {
+  display: flex;
+  justify-content: center;
+  gap: 18px;
+  margin: 30px 0;
+}
+
+.time-box {
+  min-width: 65px;
+}
+
+.time-box strong {
+  display: block;
+  font-family: 'Playfair Display', serif;
+  font-size: 27px;
+  color: #9c7b4d;
+}
+
+.time-box span {
+  font-size: 9px;
+  letter-spacing: 1px;
+}
+
+.button {
+  display: inline-block;
+  padding: 13px 28px;
+  margin: 12px 5px;
+  background: #ae9062;
+  color: white;
+  text-decoration: none;
+  font-size: 11px;
+  letter-spacing: 1px;
+  border-radius: 3px;
+  transition: 0.3s;
+}
+
+.button:hover {
+  background: #80633e;
+}
+
+.footer {
+  margin-top: 30px;
+  font-family: 'Great Vibes', cursive;
+  font-size: 29px;
+  color: #a7834e;
+}
+
+@media(max-width: 400px) {
+  .countdown { gap: 10px; }
+  .time-box { min-width: 52px; }
+}
+</style>
+</head>
+
+<body>
+
+<section class="hero">
+<div class="invitation">
+
+<div class="bismillah">﷽</div>
+
+<div class="small-title">Together with our families</div>
+
+<h1>A Beautiful Beginning</h1>
+
+<p class="message">
+With the blessings of Allah and the love of our families,
+we joyfully invite you to celebrate the engagement of
+</p>
+
+<div class="names">
+BRIDE NAME
+<br>
+<span class="ampersand">&</span>
+<br>
+GROOM NAME
+</div>
+
+<div class="gold-line"></div>
+
+<div class="label">Request the pleasure of your company</div>
+
+<div class="details">On Our Engagement</div>
+
+<div class="label">Date & Time</div>
+<div class="details" id="event-date">
+ADD YOUR DATE
+</div>
+
+<div class="gold-line"></div>
+
+<div class="label">Venue</div>
+<div class="details" id="venue">
+ADD VENUE NAME
+</div>
+
+<p class="message" id="address">
+ADD YOUR VENUE ADDRESS
+</p>
+
+<div class="label">Counting down to our special day</div>
+
+<div class="countdown">
+  <div class="time-box">
+    <strong id="days">00</strong>
+    <span>DAYS</span>
+  </div>
+  <div class="time-box">
+    <strong id="hours">00</strong>
+    <span>HOURS</span>
+  </div>
+  <div class="time-box">
+    <strong id="minutes">00</strong>
+    <span>MINUTES</span>
+  </div>
+  <div class="time-box">
+    <strong id="seconds">00</strong>
+    <span>SECONDS</span>
+  </div>
+</div>
+
+<a class="button" href="#" id="map-link" target="_blank">
+VIEW LOCATION
+</a>
+
+<div class="footer">
+Your presence is our blessing
+</div>
+
+</div>
+</section>
+
+<script>
+// EDIT YOUR ENGAGEMENT DETAILS HERE
+
+const eventDate = "2027-01-10T18:00:00";
+
+function updateCountdown() {
+  const distance = new Date(eventDate).getTime() - Date.now();
+
+  if (distance <= 0) {
+    document.querySelector(".countdown").innerHTML =
+      "Our special day has arrived!";
+    return;
+  }
+
+  document.getElementById("days").textContent =
+    Math.floor(distance / 86400000);
+
+  document.getElementById("hours").textContent =
+    Math.floor((distance % 86400000) / 3600000);
+
+  document.getElementById("minutes").textContent =
+    Math.floor((distance % 3600000) / 60000);
+
+  document.getElementById("seconds").textContent =
+    Math.floor((distance % 60000) / 1000);
+}
+
+updateCountdown();
+setInterval(updateCountdown, 1000);
+
+// Replace this with your Google Maps link
+document.getElementById("map-link").href =
+  "https://maps.google.com/";
+</script>
+
+</body>
+</html>
